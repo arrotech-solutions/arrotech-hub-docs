@@ -31,9 +31,9 @@ The Orchestrator is the engine that drives agent behavior. It follows a loop:
 
 To programmatically manage agents, refer to the following endpoints in our [API Reference](/api):
 
-- **[Deploy Agent](/api/operation/create_agent_agents_create_post):** POST `/agents/create`
-- **[Agent Status](/api/operation/get_agent_status_agents__agent_id__status_get):** GET `/agents/{agent_id}/status`
-- **[Manual Trigger](/api/operation/execute_agent_manual_agents__agent_id__execute_post):** POST `/agents/{agent_id}/execute`
+- **[Deploy Agent](/api/):** POST `/agents/create`
+- **[Agent Status](/api/):** GET `/agents/{agent_id}/status`
+- **[Manual Trigger](/api/):** POST `/agents/{agent_id}/execute`
 
 :::info
 Agents respect **Universal Guardrails**. No matter how an agent is configured, it cannot perform actions that violate your workspace's security policy.

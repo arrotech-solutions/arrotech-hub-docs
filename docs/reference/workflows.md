@@ -44,6 +44,6 @@ Workflows can include logic gates. For example:
 
 Explore these endpoints in our [API Reference](/api):
 
-- **[Generate Workflow](/api/operation/create_workflow_workflows_create_post):** POST `/workflows/create` - Use Natural Language to build steps.
-- **[Execute Workflow](/api/operation/execute_workflow_workflows__workflow_id__execute_post):** POST `/workflows/{workflow_id}/execute`
-- **[List Templates](/api/operation/get_workflow_templates_workflows_templates_get):** GET `/workflows/templates`
+- **[Generate Workflow](/api/):** POST `/workflows/create` - Use Natural Language to build steps.
+- **[Execute Workflow](/api/):** POST `/workflows/{workflow_id}/execute`
+- **[List Templates](/api/):** GET `/workflows/templates`

@@ -25,7 +25,7 @@ sequenceDiagram
 ## Key Components
 
 ### 1. Dynamic Discovery
-Use the `/mcp/tools` endpoint to fetch a list of all tools currently "equipped" in your workspace. This dynamically updates whenever you add a new [Connection](/docs/reference/connections).
+Use the `/mcp/tools` endpoint to fetch a list of all tools currently "equipped" in your workspace. This dynamically updates whenever you add a new [Connection](/docs/core-concepts/connections).
 
 ### 2. JSON Schema Validation
 Every tool has a strictly defined input schema. Arrotech validates your request before it ever reaches the external service, preventing unnecessary API failures and costs.

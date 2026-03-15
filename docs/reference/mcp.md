@@ -26,7 +26,7 @@ Each tool is defined by a name, a description, and a **JSON Schema** that dictat
 When you call `/mcp/call`, the registry:
 1.  Locates the tool implementation.
 2.  Validates your input against the JSON Schema.
-3.  Injects your encrypted [Connections](/docs/reference/connections) (tokens).
+3.  Injects your encrypted [Connections](/docs/core-concepts/connections) (tokens).
 4.  Executes the API request and returns a structured response.
 
 ### 3. Tool Discovery
@@ -36,9 +36,9 @@ The `/mcp/tools` endpoint provides a catalog of every tool your workspace is aut
 
 For custom tool development or manual execution, use these endpoints:
 
-- **[List Tools](/api/operation/list_tools_get_mcp_tools_get):** GET `/mcp/tools`
-- **[Call Tool](/api/operation/call_tool_mcp_call_post):** POST `/mcp/call`
-- **[Stream execution](/api/operation/call_tool_stream_mcp_call_stream_post):** POST `/mcp/call/stream` (SSE)
+- **[List Tools](/api/):** GET `/mcp/tools`
+- **[Call Tool](/api/):** POST `/mcp/call`
+- **[Stream execution](/api/):** POST `/mcp/call/stream` (SSE)
 
 :::tip
 Always use the `include_all=true` flag on the `/tools` endpoint during development to discover tools that may be inactive due to missing connections.

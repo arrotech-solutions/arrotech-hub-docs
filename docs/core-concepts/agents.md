@@ -20,7 +20,7 @@ graph TD
 ## Key Capabilities
 
 1.  **Stateful Memory:** Agents can recall results from previous steps within a single execution sweep.
-2.  **Dynamic Tooling:** Powered by [MCP](/docs/reference/mcp), agents automatically discover "Skills" based on your [Connections](/docs/reference/connections).
+2.  **Dynamic Tooling:** Powered by [MCP](/docs/reference/mcp), agents automatically discover "Skills" based on your [Connections](/docs/core-concepts/connections).
 3.  **Universal Guardrails:** All agent actions are filtered through a safety layer to prevent unauthorized data access.
 
 ## Advanced Usage
